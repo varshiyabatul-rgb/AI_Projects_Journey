@@ -1,7 +1,7 @@
 import requests
 
 API_URL = "https://api.groq.com/openai/v1/chat/completions"
-API_KEY = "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"  # Replace with your actual Groq API key
+API_KEY = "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"  # Replace with your actual Groq API key
 
 headers = {
     "Authorization": f"Bearer {API_KEY}",

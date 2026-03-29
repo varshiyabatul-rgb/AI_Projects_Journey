@@ -1,6 +1,6 @@
 import requests
 
-API_KEY = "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"
+API_KEY = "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"
 API_URL = "https://api.groq.com/openai/v1/chat/completions"
 
 headers = {
